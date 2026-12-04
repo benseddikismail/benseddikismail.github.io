@@ -14,7 +14,7 @@ The proposed architecture centers on an **LLM Orchestrator** and an **Evidence-G
 
 **Research Areas:** Multi-Agent Systems, Large Language Models, Retrieval-Augmented Generation, Learner Modeling, Cognitive Science, Adaptive Learning, Human-Centered AI
 
-**Research Status:** Presented at SAMYRAD 2026, Seville, Spain. Accepted for publication in forthcoming conference proceedings.
+**Research Status:** Published in the 2026 IEEE SAMYRAD proceedings (presented in Seville, Spain).
 
 <div class="row justify-content-center">
   <div class="col-sm-12 mt-3">
@@ -24,14 +24,12 @@ The proposed architecture centers on an **LLM Orchestrator** and an **Evidence-G
 
 <div class="caption text-center">
   Proposed PODSAGE architecture integrating evidence grounding, multi-agent orchestration, learner-state modeling, adaptive storytelling, conversational podcasts, assessment, and recommendation.
-
-  <!-- <br><br> -->
-
-  <!-- <a href="../../assets/pdf/PODSAGE_Agentic.pdf"
+  <br><br>
+  <a href="https://github.com/benseddikismail/PODSAGE-framework"
      class="btn btn-outline-secondary btn-sm"
      target="_blank">
-    <i class="fas fa-graduation-cap"></i> Paper
-  </a> -->
+    <i class="fab fa-github"></i> Code
+  </a>
 </div>
 
 #### Main Research Contributions
