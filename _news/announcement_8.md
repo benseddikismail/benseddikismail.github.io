@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-:sparkles: Presented _Motivated compression: Selective reporting in scientific agent teams_ at the ELLIS UnConference 2026 workshop _Multi-Agent AI for Scientific Discovery_ (December 8, 2026, Paris, France).
+:sparkles: Presented _Motivated compression: Selective reporting in scientific agent teams_ at the ELLIS UnConference 2026 workshop _Multi-Agent AI for Scientific Discovery_.

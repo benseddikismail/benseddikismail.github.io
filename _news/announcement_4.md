@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-:sparkles: EmoPAtt-Lite: Lightweight Facial Emotion Recognition* published in Springer’s Lecture Notes in Networks and Systems (2026).
+:sparkles: EmoPAtt-Lite: Lightweight Facial Emotion Recognition published in Springer’s Lecture Notes in Networks and Systems (2026).
