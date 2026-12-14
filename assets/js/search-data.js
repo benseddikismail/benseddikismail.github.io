@@ -86,6 +86,11 @@ ninja.data = [{
           description: "CIFAR-10 image classification with shuffled patches",
           section: "Projects",handler: () => {
               window.location.href = "/projects/ciphar10_classification/";
+            },},{id: "projects-confident-for-the-wrong-reasons",
+          title: 'Confident for the Wrong Reasons',
+          description: "A Counterfactual Documentation Auditing (CDA) method for detecting and neutralising care-process shortcuts that multimodal clinical AI models exploit, improving robustness and clinical validity.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/clinical-ai-shortcuts/";
             },},{id: "projects-curriculum-learning-for-nlu",
           title: 'Curriculum Learning for NLU',
           description: "Curriculum Learning for NLU using the BERT language model",
@@ -136,6 +141,11 @@ ninja.data = [{
           description: "Memcached distributed memory object caching system",
           section: "Projects",handler: () => {
               window.location.href = "/projects/memcached_lite/";
+            },},{id: "projects-motivated-compression-in-multi-agent-scientific-teams",
+          title: 'Motivated Compression in Multi-Agent Scientific Teams',
+          description: "Selective reporting and information compression in multi-agent LLM systems collaborating on scientific discovery, and how reporting incentives shape what agent teams surface.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/motivated-compression/";
             },},{id: "projects-naive-bayes-classifier",
           title: 'Naive Bayes Classifier',
           description: "Naive Bayes classifier of reviews into truthful/deceptive from scratch",
